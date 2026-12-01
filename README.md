@@ -7,6 +7,16 @@ scheduled tasks.
 Everything runs locally on your machine — **Windows, macOS or Linux** — with no Docker,
 no admin rights, and no cloud dependency (cloud models are optional).
 
+## Part of TheDataEngineX
+
+dex is the AI assistant product of TheDataEngineX - the ACTION
+pillar services stack (decision 0023 in the dataenginex repo):
+what to do, and help doing it. The name dex belongs to this
+product; the platform runtime (dex-studio) runs under the
+dataenginex command instead. Organization delivery is
+tracked on the TheDataEngineX - Delivery board:
+https://github.com/orgs/TheDataEngineX/projects/3
+
 ```
 ┌──────────────┐        ┌─────────────────────┐        ┌──────────────────────────┐
 │  Open WebUI  │───────▶│  LLM via Ollama     │───────▶│  Playwright MCP :8931    │
